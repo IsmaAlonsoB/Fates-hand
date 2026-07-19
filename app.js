@@ -41,7 +41,7 @@ function renderCard(c) {
   meaningEl.scrollTop = 0;
 
   drawCount += 1;
-  counterEl.textContent = `Cartas robadas: ${drawCount}`;
+  counterEl.textContent = `Cartas sacadas: ${drawCount}`;
 }
 
 function waitTransitionEnd(el, prop) {
@@ -66,12 +66,16 @@ async function draw() {
   }
 
   card.classList.add("shuffling");
-  await new Promise((r) => setTimeout(r, 700));
+  await new Promise((r) => setTimeout(r, 900));
   card.classList.remove("shuffling");
 
+  await new Promise((r) => setTimeout(r, 300));
+
   card.classList.add("charging");
-  await new Promise((r) => setTimeout(r, 650));
+  await new Promise((r) => setTimeout(r, 950));
   card.classList.remove("charging");
+
+  await new Promise((r) => setTimeout(r, 250));
 
   renderCard(pickRandomCard());
   detailsEl.classList.remove("hidden");

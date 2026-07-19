@@ -1,13 +1,15 @@
 # Fate's Hand — Harrow Randomizer
 
-App web (PWA) sencilla para robar una carta al azar de las 54 cartas del Mazo
+App web (PWA) sencilla para sacar una carta al azar de las 54 cartas del Mazo
 Harrow. Datos e imágenes obtenidos de [Easy Harrow
 Reference](https://mindsouplabs.github.io/harrowreference/index.html)
 (6 categorías × 9 cartas).
 
-Al tocar **"Robar carta"**, la app elige una carta al azar (nunca repite la
-misma dos veces seguidas), la baraja con una pequeña animación y la voltea en
-3D mostrando la imagen, el nombre, el alineamiento y el significado.
+Al tocar **"Sacar carta"**, la app elige una carta al azar siempre de las 54
+disponibles (nunca repite la misma dos veces seguidas, pero nunca se "gastan":
+cualquier carta puede volver a salir), la baraja con una animación pausada y
+la voltea en 3D mostrando la imagen, el nombre, el alineamiento y el
+significado.
 
 No requiere backend ni build: es HTML/CSS/JS puro y funciona offline una vez
 cargada (Service Worker + manifest de PWA), así que se puede "instalar" en el
