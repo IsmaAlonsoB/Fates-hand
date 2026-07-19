@@ -66,16 +66,16 @@ async function draw() {
   }
 
   card.classList.add("shuffling");
-  await new Promise((r) => setTimeout(r, 900));
+  await new Promise((r) => setTimeout(r, 800));
   card.classList.remove("shuffling");
 
-  await new Promise((r) => setTimeout(r, 300));
+  await new Promise((r) => setTimeout(r, 200));
 
   card.classList.add("charging");
-  await new Promise((r) => setTimeout(r, 950));
+  await new Promise((r) => setTimeout(r, 1800));
   card.classList.remove("charging");
 
-  await new Promise((r) => setTimeout(r, 250));
+  await new Promise((r) => setTimeout(r, 200));
 
   renderCard(pickRandomCard());
   detailsEl.classList.remove("hidden");
