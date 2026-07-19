@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Harrow Randomizer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2c0f4d">
+<meta name="description" content="Roba una carta al azar de las 54 del Mazo Harrow (Easy Harrow Reference).">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <h1>🎴 Harrow Randomizer</h1>
+      <p class="subtitle">Roba una carta al azar del Mazo Harrow</p>
+    </header>
+
+    <main class="stage">
+      <div class="card-slot">
+        <div id="card" class="card">
+          <div class="card-face card-back">
+            <div class="back-star">★</div>
+            <div class="back-label">Toca «Robar carta»</div>
+          </div>
+          <div class="card-face card-front">
+            <span id="cat-badge" class="badge"></span>
+            <img id="card-img" alt="" />
+            <div class="card-info">
+              <h2 id="card-name"></h2>
+              <span id="card-align" class="align"></span>
+              <p id="card-meaning"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button id="draw-btn" class="draw-btn">Robar carta</button>
+      <p id="counter" class="counter"></p>
+    </main>
+
+    <footer class="footer">
+      Datos e imágenes: <a href="https://mindsouplabs.github.io/harrowreference/index.html" target="_blank" rel="noopener">Easy Harrow Reference</a>
+    </footer>
+  </div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

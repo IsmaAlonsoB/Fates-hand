@@ -1,0 +1,221 @@
+:root {
+  --bg-top: #2c0f4d;
+  --bg-bottom: #150821;
+  --gold: #f0c46a;
+  --ink: #f5f0ff;
+  --card-back: #1a0d2e;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  background: radial-gradient(ellipse at top, var(--bg-top), var(--bg-bottom) 70%);
+  color: var(--ink);
+  font-family: "Segoe UI", Roboto, -apple-system, sans-serif;
+  overscroll-behavior: none;
+}
+
+.app {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: env(safe-area-inset-top) 16px calc(env(safe-area-inset-bottom) + 16px);
+}
+
+.topbar {
+  text-align: center;
+  padding-top: 20px;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  letter-spacing: 0.02em;
+}
+
+.subtitle {
+  margin: 4px 0 0;
+  color: #cbb8e8;
+  font-size: 0.9rem;
+}
+
+.stage {
+  flex: 1;
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  padding: 16px 0;
+}
+
+.card-slot {
+  width: 100%;
+  aspect-ratio: 3 / 4.6;
+  max-height: 62dvh;
+  perspective: 1400px;
+}
+
+.card {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.7s cubic-bezier(.2,.8,.2,1);
+}
+
+.card.flipped {
+  transform: rotateY(180deg);
+}
+
+.card.shuffling {
+  animation: shuffle 0.5s ease-in-out;
+}
+
+@keyframes shuffle {
+  0%   { transform: translateX(0) rotate(0deg); }
+  20%  { transform: translateX(-10px) rotate(-4deg); }
+  40%  { transform: translateX(8px) rotate(3deg); }
+  60%  { transform: translateX(-6px) rotate(-2deg); }
+  80%  { transform: translateX(4px) rotate(1deg); }
+  100% { transform: translateX(0) rotate(0deg); }
+}
+
+.card-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.45);
+  overflow: hidden;
+}
+
+.card-back {
+  background: linear-gradient(160deg, #3a1866, #150821 75%);
+  border: 3px solid var(--gold);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.back-star {
+  font-size: 3rem;
+  color: var(--gold);
+  text-shadow: 0 0 18px rgba(240,196,106,0.6);
+}
+
+.back-label {
+  color: #cbb8e8;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.card-front {
+  transform: rotateY(180deg);
+  background: #0f0819;
+  border: 3px solid var(--gold);
+  display: flex;
+  flex-direction: column;
+}
+
+.badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 2;
+  background: rgba(15, 8, 25, 0.85);
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  font-size: 0.72rem;
+  padding: 3px 9px;
+  border-radius: 999px;
+  letter-spacing: 0.03em;
+}
+
+#card-img {
+  width: 100%;
+  height: 52%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  background: #1a0d2e;
+}
+
+.card-info {
+  flex: 1;
+  padding: 10px 14px 14px;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.card-info h2 {
+  margin: 0 0 4px;
+  font-size: 1.15rem;
+  color: var(--ink);
+}
+
+.align {
+  align-self: flex-start;
+  font-size: 0.72rem;
+  color: #150821;
+  background: var(--gold);
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+#card-meaning {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.35;
+  color: #e6dcf7;
+  overflow-y: auto;
+}
+
+.draw-btn {
+  appearance: none;
+  border: none;
+  background: linear-gradient(135deg, var(--gold), #d69b3f);
+  color: #2a1204;
+  font-size: 1.05rem;
+  font-weight: 700;
+  padding: 14px 40px;
+  border-radius: 999px;
+  box-shadow: 0 8px 22px rgba(240,196,106,0.35);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+  touch-action: manipulation;
+}
+
+.draw-btn:active {
+  transform: scale(0.95);
+}
+
+.counter {
+  min-height: 1.2em;
+  margin: 0;
+  font-size: 0.8rem;
+  color: #9a86bf;
+}
+
+.footer {
+  font-size: 0.72rem;
+  color: #7c6a99;
+  padding: 10px 0 4px;
+  text-align: center;
+}
+
+.footer a {
+  color: #b39ddb;
+}
