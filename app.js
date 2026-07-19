@@ -10,6 +10,7 @@ const CATEGORY_LABELS = {
 const card = document.getElementById("card");
 const btn = document.getElementById("draw-btn");
 const counterEl = document.getElementById("counter");
+const detailsEl = document.getElementById("card-details");
 const imgEl = document.getElementById("card-img");
 const nameEl = document.getElementById("card-name");
 const alignEl = document.getElementById("card-align");
@@ -65,10 +66,15 @@ async function draw() {
   }
 
   card.classList.add("shuffling");
-  await new Promise((r) => setTimeout(r, 480));
+  await new Promise((r) => setTimeout(r, 700));
   card.classList.remove("shuffling");
 
+  card.classList.add("charging");
+  await new Promise((r) => setTimeout(r, 650));
+  card.classList.remove("charging");
+
   renderCard(pickRandomCard());
+  detailsEl.classList.remove("hidden");
 
   requestAnimationFrame(() => card.classList.add("flipped"));
   await waitTransitionEnd(card, "transform");

@@ -57,8 +57,9 @@ html, body {
 
 .card-slot {
   width: 100%;
-  aspect-ratio: 3 / 4.6;
-  max-height: 62dvh;
+  max-width: 320px;
+  aspect-ratio: 827 / 1358;
+  max-height: 58dvh;
   perspective: 1400px;
 }
 
@@ -67,7 +68,7 @@ html, body {
   width: 100%;
   height: 100%;
   transform-style: preserve-3d;
-  transition: transform 0.7s cubic-bezier(.2,.8,.2,1);
+  transition: transform 0.9s cubic-bezier(.2,.8,.2,1);
 }
 
 .card.flipped {
@@ -75,16 +76,36 @@ html, body {
 }
 
 .card.shuffling {
-  animation: shuffle 0.5s ease-in-out;
+  animation: shuffle 0.7s ease-in-out;
+}
+
+.card.charging .card-back {
+  animation: charge-pulse 0.65s ease-in-out infinite;
+}
+
+.card.charging .back-star {
+  animation: charge-star 0.65s ease-in-out infinite;
 }
 
 @keyframes shuffle {
   0%   { transform: translateX(0) rotate(0deg); }
-  20%  { transform: translateX(-10px) rotate(-4deg); }
-  40%  { transform: translateX(8px) rotate(3deg); }
-  60%  { transform: translateX(-6px) rotate(-2deg); }
-  80%  { transform: translateX(4px) rotate(1deg); }
+  15%  { transform: translateX(-14px) rotate(-5deg); }
+  30%  { transform: translateX(12px) rotate(4deg); }
+  45%  { transform: translateX(-10px) rotate(-3deg); }
+  60%  { transform: translateX(8px) rotate(3deg); }
+  75%  { transform: translateX(-5px) rotate(-1.5deg); }
+  90%  { transform: translateX(3px) rotate(1deg); }
   100% { transform: translateX(0) rotate(0deg); }
+}
+
+@keyframes charge-pulse {
+  0%, 100% { box-shadow: 0 12px 30px rgba(0,0,0,0.45), 0 0 0 rgba(240,196,106,0); }
+  50%      { box-shadow: 0 12px 30px rgba(0,0,0,0.45), 0 0 28px rgba(240,196,106,0.75); }
+}
+
+@keyframes charge-star {
+  0%, 100% { transform: scale(1); text-shadow: 0 0 18px rgba(240,196,106,0.6); }
+  50%      { transform: scale(1.18); text-shadow: 0 0 30px rgba(240,196,106,1); }
 }
 
 .card-face {
@@ -122,9 +143,6 @@ html, body {
 .card-front {
   transform: rotateY(180deg);
   background: #0f0819;
-  border: 3px solid var(--gold);
-  display: flex;
-  flex-direction: column;
 }
 
 .badge {
@@ -143,29 +161,31 @@ html, body {
 
 #card-img {
   width: 100%;
-  height: 52%;
+  height: 100%;
   object-fit: cover;
-  object-position: top center;
   display: block;
   background: #1a0d2e;
 }
 
-.card-info {
-  flex: 1;
-  padding: 10px 14px 14px;
-  display: flex;
-  flex-direction: column;
-  min-height: 0;
+.card-details {
+  width: 100%;
+  max-width: 340px;
+  text-align: center;
+  transition: opacity 0.3s ease;
 }
 
-.card-info h2 {
-  margin: 0 0 4px;
+.card-details.hidden {
+  display: none;
+}
+
+.card-details h2 {
+  margin: 0 0 6px;
   font-size: 1.15rem;
   color: var(--ink);
 }
 
 .align {
-  align-self: flex-start;
+  display: inline-block;
   font-size: 0.72rem;
   color: #150821;
   background: var(--gold);
@@ -178,8 +198,9 @@ html, body {
 #card-meaning {
   margin: 0;
   font-size: 0.85rem;
-  line-height: 1.35;
+  line-height: 1.4;
   color: #e6dcf7;
+  max-height: 22dvh;
   overflow-y: auto;
 }
 
