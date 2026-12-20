@@ -19,6 +19,7 @@ html, body {
 }
 
 .app {
+  min-height: 100vh;
   min-height: 100dvh;
   display: flex;
   flex-direction: column;
@@ -57,9 +58,11 @@ html, body {
 
 .card-slot {
   width: 100%;
-  max-width: 320px;
   aspect-ratio: 827 / 1358;
-  max-height: 58dvh;
+  /* Size both axes together so the button fits below the card. */
+  max-width: min(320px, 35vh);
+  --available-height: calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 180px);
+  max-width: clamp(140px, var(--available-height) * 827 / 1358, min(320px, 35dvh));
   perspective: 1400px;
 }
 
@@ -245,4 +248,23 @@ html, body {
 
 .footer a {
   color: #b39ddb;
+}
+
+@media (max-height: 500px) and (min-width: 480px) {
+  .topbar { padding-top: 8px; }
+
+  .stage {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    justify-items: center;
+    gap: 8px;
+    padding: 8px 0;
+  }
+
+  .card-slot {
+    grid-row: 1 / span 3;
+    max-width: min(160px, 35vh);
+  }
+
+  .draw-btn { padding-inline: 20px; }
 }
