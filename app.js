@@ -38,7 +38,6 @@ function renderCard(c) {
   alignEl.textContent = c.alignment;
   meaningEl.textContent = c.meaning;
   badgeEl.textContent = CATEGORY_LABELS[c.category] || c.category;
-  meaningEl.scrollTop = 0;
 
   drawCount += 1;
   counterEl.textContent = `Cartas sacadas: ${drawCount}`;

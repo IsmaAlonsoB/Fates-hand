@@ -3,7 +3,7 @@ const CARDS = [
     "slug": "paladin",
     "name": "The Paladin",
     "alignment": "LG",
-    "meaning": "symbolizes standing strong in the face of adversity. The Paladin does not back down under any circumstances. This card usually indicates the need to stay the course or do what one knows is right, even if it takes a heavy toll. If the card is misaligned, such a course might be foolhardy.",
+    "meaning": "Invita a defender tus principios y mantener el rumbo aunque hacerlo tenga un coste. En una posición desfavorable, la firmeza puede convertirse en temeridad.",
     "image": "paladin.jpg",
     "category": "strength"
   },
@@ -11,7 +11,7 @@ const CARDS = [
     "slug": "keep",
     "name": "The Keep",
     "alignment": "NG",
-    "meaning": "is a symbol of quiet strength, one that can move when necessary, yet stand firm through the greatest hardship. Those represented by The Keep are not shaken by any force. If The Keep appears misaligned, it can mean giving way to temptation or falling in the face of greater strength.",
+    "meaning": "Habla de la fuerza serena que permite adaptarse y resistir bajo presión. En una posición desfavorable, advierte de una tentación o de una fuerza difícil de resistir.",
     "image": "keep.jpg",
     "category": "strength"
   },
@@ -19,7 +19,7 @@ const CARDS = [
     "slug": "bigsky",
     "name": "The Big Sky",
     "alignment": "CG",
-    "meaning": "shows an epic moment as the slaves of a nation are freed. The slaves’ freedom specifies momentous and powerful change, as old shackles are cast off in the light of day. If misaligned, those castoff shackles might be replaced with worse ones.",
+    "meaning": "Anuncia una liberación o un cambio decisivo que rompe viejas ataduras. En una posición desfavorable, conviene comprobar que la nueva situación no imponga ataduras peores.",
     "image": "bigsky.jpg",
     "category": "strength"
   },
@@ -27,7 +27,7 @@ const CARDS = [
     "slug": "forge",
     "name": "The Forge",
     "alignment": "LN",
-    "meaning": "evokes strength through great diversity. The blacksmith represents those who can survive the mephits’ trial by fire, but The Forge’s fire is so strong it burns many to cinders instead. This card often represents a dangerous event that needs many sources of strength to overcome.",
+    "meaning": "Ante una prueba peligrosa, reunir capacidades distintas puede marcar la diferencia. La presión que fortalece a algunas personas puede desbordar a otras.",
     "image": "forge.jpg",
     "category": "strength"
   },
@@ -35,7 +35,7 @@ const CARDS = [
     "slug": "bear",
     "name": "The Bear",
     "alignment": "N",
-    "meaning": "is pure strength. People often make the mistake of thinking The Bear can be tamed or trained. When someone believes he has The Bear under control, that person eventually learns the error of his ways. Brute force might be required here, but the consequences of its use might be severe.",
+    "meaning": "Señala una fuerza bruta difícil de dominar. Recurrir a ella puede ser necesario, pero sus consecuencias pueden ser graves.",
     "image": "bear.jpg",
     "category": "strength"
   },
@@ -43,7 +43,7 @@ const CARDS = [
     "slug": "uprising",
     "name": "The Uprising",
     "alignment": "CN",
-    "meaning": "represents being caught in the clutches of something much more powerful than you. It is an overwhelming strength that often crushes what comes in contact with it. The crown held high signifies an overthrowing of a leader of some sort. In the spread, it indicates a force much stronger than the person receiving the reading.",
+    "meaning": "Una fuerza que te supera toma el control de la situación. La caída de quien manda puede ser una señal de ese cambio.",
     "image": "uprising.jpg",
     "category": "strength"
   },
@@ -51,7 +51,7 @@ const CARDS = [
     "slug": "fiend",
     "name": "The Fiend",
     "alignment": "LE",
-    "meaning": "depicts a devil swallowing innocents. It can indicate the deaths of many in a great calamity or, if misaligned, the salvation from the same calamity. The Fiend can also indicate that some sort of dark and intelligent creature is in the area, endangering the populace.",
+    "meaning": "Advierte de una calamidad o de una presencia astuta y peligrosa para la comunidad. En una posición desfavorable, puede anunciar que se evitará la desgracia.",
     "image": "fiend.jpg",
     "category": "strength"
   },
@@ -59,7 +59,7 @@ const CARDS = [
     "slug": "beating",
     "name": "The Beating",
     "alignment": "NE",
-    "meaning": "signifies coming under attack from all sides, but it can also indicate the dissolution of the self—mentally. Whether the strength is of the flesh or the mind, it dissolves under the relentless attack. Misaligned, this card suggests that during the assault, undiscovered strength is found.",
+    "meaning": "Refleja una presión constante que agota tanto el cuerpo como la mente. En una posición desfavorable, la adversidad puede revelar una fortaleza desconocida.",
     "image": "beating.jpg",
     "category": "strength"
   },
@@ -67,7 +67,7 @@ const CARDS = [
     "slug": "cyclone",
     "name": "The Cyclone",
     "alignment": "CE",
-    "meaning": "is a force that tears through whatever it meets. This disaster does not come in the course of natural order but is one that comes from the plots of intelligent beings. The Cyclone signifies war, arson, or other plans that destroy everything they touch. Misaligned, this card can indicate renewal after a blustery trial.",
+    "meaning": "Advierte de una destrucción provocada, como una guerra o un incendio intencionado. En una posición desfavorable, tras la prueba puede llegar la renovación.",
     "image": "cyclone.jpg",
     "category": "strength"
   },
@@ -75,7 +75,7 @@ const CARDS = [
     "slug": "hiddentruth",
     "name": "The Hidden Truth",
     "alignment": "LG",
-    "meaning": "symbolizes the ability to see past the obvious and the banal to a greater truth within. Sometimes this discovery is an esoteric one, sometimes it is a literal find, such as an item revealed within a room. Regardless, it is a card with the power to reveal secrets. Misaligned, it can mean a secret being revealed to the subject’s detriment.",
+    "meaning": "Invita a mirar más allá de lo evidente para descubrir un secreto, una verdad o algo que estaba oculto. En una posición desfavorable, la revelación puede perjudicarte.",
     "image": "hiddentruth.jpg",
     "category": "intelligence"
   },
@@ -83,7 +83,7 @@ const CARDS = [
     "slug": "wanderer",
     "name": "The Wanderer",
     "alignment": "NG",
-    "meaning": "is a collector. This centaur appreciates that which others regard as junk or trash. The Wanderer appears to those clever enough to find the true worth in something others ignore or treat as worthless. Misaligned, The Wanderer signifies a loss of values, or the inability to see what is truly valuable in a person or situation.",
+    "meaning": "Señala la capacidad de reconocer el valor de lo que otros descartan. En una posición desfavorable, advierte de que puedes perder de vista lo que de verdad importa.",
     "image": "wanderer.jpg",
     "category": "intelligence"
   },
@@ -91,7 +91,7 @@ const CARDS = [
     "slug": "joke",
     "name": "The Joke",
     "alignment": "CG",
-    "meaning": "shows a terror that must be overcome—but not by physical means. This monster can only be defeated by trickery or artifice. This card can represent the value of humor in finding the way past a difficult person or task. When misaligned, it often signals that the joke will be on you.",
+    "meaning": "El ingenio y el humor pueden abrir paso ante un obstáculo que la fuerza no resolvería. En una posición desfavorable, la burla puede volverse contra ti.",
     "image": "joke.jpg",
     "category": "intelligence"
   },
@@ -99,7 +99,7 @@ const CARDS = [
     "slug": "inquisitor",
     "name": "The Inquisitor",
     "alignment": "LN",
-    "meaning": "accepts nothing save the truth. He represents immutable reality, that which cannot be fooled or swayed in any way. To attempt to go against this unchangeable object, person, or idea is to court disaster.",
+    "meaning": "Hay una verdad firme que ningún engaño puede alterar. Empeñarse en combatirla puede agravar la situación.",
     "image": "inquisitor.jpg",
     "category": "intelligence"
   },
@@ -107,7 +107,7 @@ const CARDS = [
     "slug": "foreigntrader",
     "name": "The Foreign Trader",
     "alignment": "N",
-    "meaning": "is the card of spies and peddlers alike. Any who trade in information are subject to this card’s influence. A bargain made under this card’s auspice always concludes true, but the ramifications of the pact might be shocking for those who do not understand its implications.",
+    "meaning": "La información es una moneda de cambio. El acuerdo se cumplirá, aunque sus consecuencias pueden sorprender a quien desconozca lo que implica.",
     "image": "foreigntrader.jpg",
     "category": "intelligence"
   },
@@ -115,7 +115,7 @@ const CARDS = [
     "slug": "vision",
     "name": "The Vision",
     "alignment": "CN",
-    "meaning": "represents arcane knowledge. Such knowledge can take the form of madness or cryptic words. This card often means an encounter with a crazy person, but it can also signify a brush with genius.",
+    "meaning": "Apunta a un conocimiento arcano que puede llegar en palabras enigmáticas o de manos de alguien insólito. La genialidad y el delirio pueden parecerse.",
     "image": "vision.jpg",
     "category": "intelligence"
   },
@@ -123,7 +123,7 @@ const CARDS = [
     "slug": "rakshasa",
     "name": "The Rakshasa",
     "alignment": "LE",
-    "meaning": "is the card of dominance and mind control. The creature sitting serenely upon the back of the slave indicates an exterior force imposing itself upon another being’s mind. On occasion, the slavery is literal, but more often it is mental enslavement to a force or idea. Misaligned, that enslavement can be cast off in the face of new information.",
+    "meaning": "Advierte de una influencia que somete la voluntad o el pensamiento. En una posición desfavorable, un dato nuevo puede ayudarte a romper ese dominio.",
     "image": "rakshasa.jpg",
     "category": "intelligence"
   },
@@ -131,7 +131,7 @@ const CARDS = [
     "slug": "idiot",
     "name": "The Idiot",
     "alignment": "NE",
-    "meaning": "is a card of grave foolishness and greed. It can mean bribery, blackmail, or naivety so grand it can see no evil. The goblins have captured a foolhardy man, representing the knowledge that loss of dignity can precede loss of life. Misaligned, this card might indicate feigning of idiocy to disguise one’s gifts.",
+    "meaning": "La codicia y la ingenuidad pueden dejarte expuesto al soborno, al chantaje o a peligros mayores. En una posición desfavorable, la torpeza puede ser fingida para ocultar un talento.",
     "image": "idiot.jpg",
     "category": "intelligence"
   },
@@ -139,7 +139,7 @@ const CARDS = [
     "slug": "snakebite",
     "name": "The Snakebite",
     "alignment": "CE",
-    "meaning": "is a vile, poisoned weapon. Poison takes many forms—not all of them physical. The poison on the assassin’s blade represents the death of ideas and freedom, as well as the ability to turn friends against each other or poison the minds of the virtuous. Misaligned, this card can mean a mental leap, a new friendship, or a discovery.",
+    "meaning": "Advierte de una influencia que enfrenta a los amigos, sofoca las ideas o socava la libertad. En una posición desfavorable, sugiere un descubrimiento, un cambio de perspectiva o una nueva amistad.",
     "image": "snakebite.jpg",
     "category": "intelligence"
   },
@@ -147,7 +147,7 @@ const CARDS = [
     "slug": "trumpet",
     "name": "The Trumpet",
     "alignment": "LG",
-    "meaning": "is a declaration of power. This archon is an aggressive force who wades into the direst situations without hesitation in the cause of right. Misaligned, it suggests the motives aren’t noble, bringing injury and crumbling strength. It is a card that grants all or nothing at all.",
+    "meaning": "Llama a intervenir con decisión cuando hay mucho en juego. En una posición desfavorable, actuar por motivos turbios puede causar daño y debilitar tu posición.",
     "image": "trumpet.jpg",
     "category": "constitution"
   },
@@ -155,7 +155,7 @@ const CARDS = [
     "slug": "survivor",
     "name": "The Survivor",
     "alignment": "NG",
-    "meaning": "represents a person who has been through an ordeal of some kind. Surrounded by his fallen comrades, the man represents someone or something thought lost forever, but found once more. It can also represent rebirth. Misaligned, The Survivor can evoke terrible news or a profound loss.",
+    "meaning": "Tras una dura prueba, algo que dabas por perdido puede regresar o dar paso a un renacimiento. En una posición desfavorable, puede anunciar una pérdida profunda o malas noticias.",
     "image": "survivor.jpg",
     "category": "constitution"
   },
@@ -163,7 +163,7 @@ const CARDS = [
     "slug": "desert",
     "name": "The Desert",
     "alignment": "CG",
-    "meaning": "is an environment so bleak that none can survive it without aid. For those who find that aid, the journey across the wastes can lead to great things. Misaligned, it implies the subject cannot rely on the help of others and will assuredly be lost. The sphinx on this card can refer to a mystic or doctor bringing salvation in times of plague or illness",
+    "meaning": "La travesía exige ayuda y puede llevarte lejos si la encuentras. Ante una enfermedad, esa ayuda podría venir de alguien con conocimientos de curación. En una posición desfavorable, el apoyo puede faltar.",
     "image": "desert.jpg",
     "category": "constitution"
   },
@@ -171,7 +171,7 @@ const CARDS = [
     "slug": "brassdwarf",
     "name": "The Brass Dwarf",
     "alignment": "LN",
-    "meaning": "shows an azer who represents invulnerability to a current danger. Although others might fall, he remains hale and strong. The Brass Dwarf can also mean a failure or dark fate for one, which in turn might save all others around him from a greater danger.",
+    "meaning": "Sugiere que podrás resistir un peligro que afecta a quienes te rodean. También puede indicar que el infortunio de una persona librará a otras de un daño mayor.",
     "image": "brassdwarf.jpg",
     "category": "constitution"
   },
@@ -179,7 +179,7 @@ const CARDS = [
     "slug": "teamster",
     "name": "The Teamster",
     "alignment": "N",
-    "meaning": "is a driving external force that keeps the subject going, no matter what. This force can be physical or mental, as a person who exhorts others to continue on when they have no more strength to give. The force can be for good or ill but cannot be ignored. The half-orc depicted is leading a life of constant toil, but for his own betterment.",
+    "meaning": "Un impulso externo te empuja a seguir cuando apenas quedan fuerzas. Puede ayudarte o perjudicarte, pero tendrá peso en lo que ocurra.",
     "image": "teamster.jpg",
     "category": "constitution"
   },
@@ -187,7 +187,7 @@ const CARDS = [
     "slug": "mountainman",
     "name": "The Mountain Man",
     "alignment": "CN",
-    "meaning": "signifies an encounter with a physical power outside of one’s control. The giant could personify an authority, an army, an earthquake, or even a desperately needed rainstorm in a parched land. Acceding to the force might be wise, but surviving it is paramount.",
+    "meaning": "Anuncia una fuerza fuera de tu control, desde una autoridad hasta un fenómeno natural. Ceder puede ser prudente cuando lo principal es salir adelante.",
     "image": "mountainman.jpg",
     "category": "constitution"
   },
@@ -195,7 +195,7 @@ const CARDS = [
     "slug": "tangledbriar",
     "name": "The Tangled Briar",
     "alignment": "LE",
-    "meaning": "is a card of ancient deeds. It indicates an object or person from long ago that will somehow have great influence on the situation. The object or person in question is one lost or murdered in some foul way. Misaligned, the thorny past brings not just pain, but hope for the future.",
+    "meaning": "Una persona o un objeto ligado a una injusticia antigua vuelve a influir en el presente. En una posición desfavorable, ese pasado doloroso también puede abrir una posibilidad de futuro.",
     "image": "tangledbriar.jpg",
     "category": "constitution"
   },
@@ -203,7 +203,7 @@ const CARDS = [
     "slug": "sickness",
     "name": "The Sickness",
     "alignment": "NE",
-    "meaning": "represents plague, pestilence, famine, and disease. It can also indicate corruption of the soul or of a multitude of souls. If misaligned, The Sickness represents either great health or a chance to stop such a disaster",
+    "meaning": "Advierte de enfermedad, escasez o corrupción que puede extenderse a una comunidad. En una posición desfavorable, puede señalar buena salud o la ocasión de frenar el daño.",
     "image": "sickness.jpg",
     "category": "constitution"
   },
@@ -211,7 +211,7 @@ const CARDS = [
     "slug": "waxworks",
     "name": "The Waxworks",
     "alignment": "CE",
-    "meaning": "is a place of helplessness and physical entropy. The mind might be willing, but the flesh is frozen in this place of horror. It is also the card of torture and imprisonment, signifying literal inability to move or a paralysis of a more prosaic kind. Misaligned, this card indicates an abundance of energy at a crucial moment that changes all.",
+    "meaning": "Habla de parálisis, encierro o impotencia a pesar de las ganas de actuar. En una posición desfavorable, un impulso de energía en el momento justo puede cambiarlo todo.",
     "image": "waxworks.jpg",
     "category": "constitution"
   },
@@ -219,7 +219,7 @@ const CARDS = [
     "slug": "wingedserpent",
     "name": "The Winged Serpent",
     "alignment": "LG",
-    "meaning": "is a powerful being. Knowledge and prudence are separate keeps bridged by understanding. The couatl represents this bridge, knowing whether now is the time to strike. Misaligned, this card means either not seizing a moment or doing so ill-advisedly.",
+    "meaning": "El conocimiento y la prudencia ayudan a reconocer el momento de actuar. En una posición desfavorable, puedes dejar pasar la oportunidad o precipitarte.",
     "image": "wingedserpent.jpg",
     "category": "wisdom"
   },
@@ -227,7 +227,7 @@ const CARDS = [
     "slug": "midwife",
     "name": "The Midwife",
     "alignment": "NG",
-    "meaning": "is a conduit to creation, although she does not create on her own. This halfling is a key that lets new life or information into the world. Her heart can see the good in even the worst situation. She can see the import of any new arrival, but if the card is misaligned, the new arrival will likely not inspire much joy",
+    "meaning": "Alguien facilita la llegada de una vida, una noticia o una posibilidad, y sabe reconocer su importancia. En una posición desfavorable, lo que llega puede causar disgusto.",
     "image": "midwife.jpg",
     "category": "wisdom"
   },
@@ -235,7 +235,7 @@ const CARDS = [
     "slug": "publican",
     "name": "The Publican",
     "alignment": "CG",
-    "meaning": "represents fellowship and camaraderie, and a place of refuge for those in need. Most would find the cyclops inconsequential, but he has insights relevant to the reading or a quest. Misaligned, The Publican represents refuge unfound or false information given at a crucial moment.",
+    "meaning": "Ofrece camaradería, refugio y una pista valiosa de quien menos esperabas. En una posición desfavorable, el refugio puede faltar o la información resultar falsa.",
     "image": "publican.jpg",
     "category": "wisdom"
   },
@@ -243,7 +243,7 @@ const CARDS = [
     "slug": "queenmother",
     "name": "The Queen Mother",
     "alignment": "LN",
-    "meaning": "is knowledge personified. The formian knows all but does not reveal anything to anyone who does not show her proper worship. She is fond of the powerless and the underclasses, for they serve her when the more powerful refuse. She represents the need to become part of a society, or to bow before those who know more than you.",
+    "meaning": "El conocimiento está en manos de alguien que espera reconocimiento y cuenta con quienes tienen menos poder. Puede ser momento de integrarte en una comunidad o de aprender de quien sabe más.",
     "image": "queenmother.jpg",
     "category": "wisdom"
   },
@@ -251,7 +251,7 @@ const CARDS = [
     "slug": "owl",
     "name": "The Owl",
     "alignment": "N",
-    "meaning": "represents the eternal wisdom of the natural order. It is the harsh realism that causes a pack of wolves to cull the weak in the herd. It is tragic for the culled deer, but through such actions the herd grows stronger. The needle The Owl holds binds life together, but just as easily can pick that life apart.",
+    "meaning": "La naturaleza impone decisiones duras que pueden fortalecer al conjunto a costa de un individuo. La misma sabiduría que sostiene el equilibrio permite deshacerlo.",
     "image": "owl.jpg",
     "category": "wisdom"
   },
@@ -259,7 +259,7 @@ const CARDS = [
     "slug": "carnival",
     "name": "The Carnival",
     "alignment": "CN",
-    "meaning": "is the card of illusions and false dreams. This card can heighten the power of the arcane, but depending on such whimsical forces can be risky. For others, this card depicts imprudent plans or unrealistic ambitions.",
+    "meaning": "Las ilusiones pueden potenciar la magia o alimentar ambiciones poco realistas. Conviene pensar qué parte del plan depende de algo imprevisible.",
     "image": "carnival.jpg",
     "category": "wisdom"
   },
@@ -267,7 +267,7 @@ const CARDS = [
     "slug": "eclipse",
     "name": "The Eclipse",
     "alignment": "LE",
-    "meaning": "represents self-doubt and loss of purpose. This card afflicts those with faith in the divine, as their talents can wane under this stress. It can also indicate a loss of way along a path. If misaligned, it can augur an unheralded ability coming to the fore or a concealed location revealed.",
+    "meaning": "La duda puede hacerte perder el rumbo, la fe o la confianza en tus capacidades. En una posición desfavorable, puede salir a la luz un talento inesperado o un lugar oculto.",
     "image": "eclipse.jpg",
     "category": "wisdom"
   },
@@ -275,7 +275,7 @@ const CARDS = [
     "slug": "mutehag",
     "name": "The Mute Hag",
     "alignment": "NE",
-    "meaning": "might be silent, but the eye she holds lets her see into the hearts of men. This hag invokes blood pacts and poisonous secrets, the kind that turn brother against brother and son against father. It is a card that performers loathe, as it leaves them stumbling over their words and songs. Misaligned, it indicates unshakable loyalty and lucidity of speech.",
+    "meaning": "Advierte de pactos y secretos capaces de dividir a una familia o de hacerte perder la voz en un momento decisivo. En una posición desfavorable, anuncia lealtad firme y claridad al hablar.",
     "image": "mutehag.jpg",
     "category": "wisdom"
   },
@@ -283,7 +283,7 @@ const CARDS = [
     "slug": "lost",
     "name": "The Lost",
     "alignment": "CE",
-    "meaning": "is the card of emptiness and loss of identity. The bodak shown is forever mad, lost in a world of lunatics, insane asylums, and mass killers. For those under its influence, the world makes no sense. It evokes times where all is babble, as when meeting someone who speaks only in another tongue. Misaligned, it can indicate clarity of mind under duress.",
+    "meaning": "Refleja el vacío de perder tus referencias o tu sentido de identidad. En una posición desfavorable, puedes encontrar lucidez en medio de la confusión.",
     "image": "lost.jpg",
     "category": "wisdom"
   },
@@ -291,7 +291,7 @@ const CARDS = [
     "slug": "dance",
     "name": "The Dance",
     "alignment": "LG",
-    "meaning": "is a rich and delicate framework that, like the universe itself, requires everyone within it to abide by its rules, lest the entire construct collapse. It advises staying in perfect step, knowing your place in the greater good. Those who step out of the pattern do so at their peril. Misaligned, that pattern might be hypnotic, but not to the good of all.",
+    "meaning": "El equilibrio colectivo depende de que cada cual entienda su papel. En una posición desfavorable, seguir el ritmo del grupo puede favorecer intereses ajenos al bien común.",
     "image": "dance.jpg",
     "category": "dexterity"
   },
@@ -299,7 +299,7 @@ const CARDS = [
     "slug": "cricket",
     "name": "The Cricket",
     "alignment": "NG",
-    "meaning": "is a grig, a creature whose mind is as quick as its body. It represents speed and quick passage. Although The Cricket is commonly associated with travel, the peach it sits by represents treasure at the end. If misaligned, the journey will go poorly, and the treasure will be one that is lost rather than found.",
+    "meaning": "Anuncia un avance rápido, a menudo un viaje con una recompensa al final. En una posición desfavorable, el trayecto puede complicarse y perderse algo valioso.",
     "image": "cricket.jpg",
     "category": "dexterity"
   },
@@ -307,7 +307,7 @@ const CARDS = [
     "slug": "juggler",
     "name": "The Juggler",
     "alignment": "CG",
-    "meaning": "represents fate, the gods, or those who play with the lives and destinies of others. If this titanic Juggler can keep up his rhythm, he will achieve his goals. But in a misaligned placement, he falters, and tragedy and failure are assured for those whose lives he meddled in.",
+    "meaning": "Quien juega con el destino ajeno puede lograr su objetivo mientras mantenga el control. En una posición desfavorable, un descuido puede arrastrar a quienes dependen de él.",
     "image": "juggler.jpg",
     "category": "dexterity"
   },
@@ -315,7 +315,7 @@ const CARDS = [
     "slug": "locksmith",
     "name": "The Locksmith",
     "alignment": "LN",
-    "meaning": "presents the subject with the keys she needs to unlock her destiny. He grants the tools to access a new location, clue, or treasure. He does not grant insight into how or where to use the tools granted. This card often represents a strange, ancient, or magical object.",
+    "meaning": "Recibes una herramienta para acceder a un lugar, una pista o un tesoro. Puede ser un objeto antiguo o mágico, y descubrir cómo usarlo forma parte de la tarea.",
     "image": "locksmith.jpg",
     "category": "dexterity"
   },
@@ -323,7 +323,7 @@ const CARDS = [
     "slug": "peacock",
     "name": "The Peacock",
     "alignment": "N",
-    "meaning": "is a creature of astonishing beauty, but it is a beauty that can only be retained if frozen like a cockatrice’s statues. Smarter people accept the passage of time and dance out of The Peacock’s way. Its appearance always signifies a sudden personal shift in attitude or societal change.",
+    "meaning": "Anticipa un cambio repentino de actitud o de costumbres. Aferrarte a una belleza que solo se conserva inmóvil puede impedirte aceptar el paso del tiempo.",
     "image": "peacock.jpg",
     "category": "dexterity"
   },
@@ -331,7 +331,7 @@ const CARDS = [
     "slug": "rabbitprince",
     "name": "The Rabbit Prince",
     "alignment": "CN",
-    "meaning": "is a quirky fellow who represents the vagaries of hand-to-hand combat. The Prince is battle personified and nothing if not capricious. As his broken sword symbolizes, any combatant can fall in battle, no matter how brave or skilled. This card sometimes stands for younger members of royalty or other powerful households.",
+    "meaning": "En combate, incluso la destreza y el valor pueden ceder ante el azar. La carta también puede aludir a alguien joven de una familia poderosa.",
     "image": "rabbitprince.jpg",
     "category": "dexterity"
   },
@@ -339,7 +339,7 @@ const CARDS = [
     "slug": "avalanche",
     "name": "The Avalanche",
     "alignment": "LE",
-    "meaning": "is disaster. It is an unthinking, unreasoning thing that overruns all who get in its way. It can represent physical disaster or the disaster that comes from a panicked crowd or other unthinking group or entity. If misaligned, the calamity is likely to be averted, though not without consequence.",
+    "meaning": "Advierte de una catástrofe física o de un grupo arrastrado por el pánico. En una posición desfavorable, el desastre puede evitarse, aunque deje consecuencias.",
     "image": "avalanche.jpg",
     "category": "dexterity"
   },
@@ -347,7 +347,7 @@ const CARDS = [
     "slug": "crows",
     "name": "The Crows",
     "alignment": "NE",
-    "meaning": "are a dangerous bunch who indicate violent taking of that which is loved. When The Crows appear, murder, theft, or other shocking loss occurs. If misaligned, such acts can be averted or the thievery is a just one.",
+    "meaning": "Señala la pérdida violenta de algo querido, por robo, muerte u otro golpe repentino. En una posición desfavorable, el daño puede evitarse o el robo responder a una causa justa.",
     "image": "crows.jpg",
     "category": "dexterity"
   },
@@ -355,7 +355,7 @@ const CARDS = [
     "slug": "demonslantern",
     "name": "The Demon's Lantern",
     "alignment": "CE",
-    "meaning": "is the card of traps and tricks, sleight of hand and sleight of mind. These will-o’- wisps and the man who sought their light represent an impossible or intractable situation. Misaligned, it represents an opportunity or a guide arriving at a perfect moment to show the way.",
+    "meaning": "Advierte de trampas y señuelos que te llevan a un callejón sin salida. En una posición desfavorable, una oportunidad o una guía puede aparecer justo a tiempo.",
     "image": "demonslantern.jpg",
     "category": "dexterity"
   },
@@ -363,7 +363,7 @@ const CARDS = [
     "slug": "emptythrone",
     "name": "The Empty Throne",
     "alignment": "LG",
-    "meaning": "has a sense of loss that is palpable. The ghost signifies that those who are gone will always be with us. They taught us important lessons, if only we choose to listen. This card can bring information from a far-off or ancient source. If misaligned, the ghosts of the past are restless, and might require effort to set at peace.",
+    "meaning": "La ausencia pesa, pero las enseñanzas de quienes se fueron aún pueden orientarte. También puede llegar información de una fuente lejana o antigua. En una posición desfavorable, queda algo del pasado por resolver.",
     "image": "emptythrone.jpg",
     "category": "charisma"
   },
@@ -371,7 +371,7 @@ const CARDS = [
     "slug": "theater",
     "name": "The Theater",
     "alignment": "NG",
-    "meaning": "is the card of true prophecy. The puppets act out a scene, just as the prophet acts out a scene in which she has no part. The prophet is the audience and the prophecy is the show. She has no influence on what she sees, and its importance is often not recognized until too late. If misaligned, the prophecy is just for show.",
+    "meaning": "Anuncia una profecía cuyo curso queda fuera del control de quien la contempla. Su importancia puede entenderse tarde. En una posición desfavorable, la profecía puede ser una puesta en escena.",
     "image": "theater.jpg",
     "category": "charisma"
   },
@@ -379,7 +379,7 @@ const CARDS = [
     "slug": "unicorn",
     "name": "The Unicorn",
     "alignment": "CG",
-    "meaning": "is a card that generously offers that which the subject seeks, just as the charger in the picture offers up its fruit. When misaligned, the card means betrayal, poisoning, or a false friend.",
+    "meaning": "Sugiere que recibirás con generosidad lo que buscas. En una posición desfavorable, advierte de una traición, un envenenamiento o una amistad fingida.",
     "image": "unicorn.jpg",
     "category": "charisma"
   },
@@ -387,7 +387,7 @@ const CARDS = [
     "slug": "marriage",
     "name": "The Marriage",
     "alignment": "LN",
-    "meaning": "can be a union of people, ideas, kingdoms, or other distinct things. The progeny of the salamander and water weird shows that a union might bring forth new power from both parties, or it might be a ruinous joining of that which should never have been united. Once wedded, the two cannot be parted. This is the card of permanent change.",
+    "meaning": "Una unión entre personas, ideas o comunidades trae un cambio duradero. Puede dar fuerza a ambas partes o unir de forma dañina aquello que resultaba incompatible.",
     "image": "marriage.jpg",
     "category": "charisma"
   },
@@ -395,7 +395,7 @@ const CARDS = [
     "slug": "twin",
     "name": "The Twin",
     "alignment": "N",
-    "meaning": "signals duality of purpose or identity. This doppelganger can also mean indecision, as a person or group wavers between very different options. It can also mean divided loyalties abound. The card makes a harrower wary, as it can also mean the entire spread has a hidden or reversed meaning.",
+    "meaning": "Señala una identidad dividida, una decisión difícil o lealtades enfrentadas. También invita a considerar si toda la tirada admite un sentido oculto o inverso.",
     "image": "twin.jpg",
     "category": "charisma"
   },
@@ -403,7 +403,7 @@ const CARDS = [
     "slug": "courtesan",
     "name": "The Courtesan",
     "alignment": "CN",
-    "meaning": "is the card of political intrigue. Her mask embodies the social niceties that must be followed. If it slips, negotiations can take an unexpected turn. The card can also indicate a woman of power who shapes events. How she is treated decides the outcome of the situation.",
+    "meaning": "En una negociación delicada, las formas sociales pueden determinar el resultado. La carta también puede señalar a una mujer influyente cuya reacción depende de cómo la traten.",
     "image": "courtesan.jpg",
     "category": "charisma"
   },
@@ -411,7 +411,7 @@ const CARDS = [
     "slug": "tyrant",
     "name": "The Tyrant",
     "alignment": "LE",
-    "meaning": "indicates a ruler who is a blight upon those ruled. The dragon might indicate a monarch, overseer, or head of a household. Whoever this person is, he does harm to those over whom he holds sway, whether he realizes it or not. Misaligned, it might show a tyrant revealed or dethroned.",
+    "meaning": "Alguien con autoridad causa daño a quienes dependen de su poder, incluso sin darse cuenta. En una posición desfavorable, el abuso puede salir a la luz y el tirano puede perder su puesto.",
     "image": "tyrant.jpg",
     "category": "charisma"
   },
@@ -419,7 +419,7 @@ const CARDS = [
     "slug": "betrayal",
     "name": "The Betrayal",
     "alignment": "NE",
-    "meaning": "is selfishness incarnate. Envy twists the spirit and leads ultimately to devastation. It can also indicate a person whose loveliness hides an evil heart. Misaligned, the card means self-sacrifice or turning away from the material world and its temptations.",
+    "meaning": "La envidia y el egoísmo pueden esconderse tras una apariencia encantadora y acabar causando daño. En una posición desfavorable, señala un sacrificio personal o la renuncia a una tentación material.",
     "image": "betrayal.jpg",
     "category": "charisma"
   },
@@ -427,7 +427,7 @@ const CARDS = [
     "slug": "liar",
     "name": "The Liar",
     "alignment": "CE",
-    "meaning": "is love at its most treacherous. This is not the love that moves mountains, this is the love that rips the heart in two and causes lovers to leap to their deaths. This lamia can mean obsession, unrequited passion, or doomed love. Misaligned, the card can indicate a new relationship beginning, although disguised as something much less beautiful.",
+    "meaning": "Advierte de una pasión obsesiva, no correspondida o destinada a hacer daño. En una posición desfavorable, puede empezar una relación nueva bajo una apariencia poco atractiva.",
     "image": "liar.jpg",
     "category": "charisma"
   }
